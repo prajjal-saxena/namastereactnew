@@ -1,0 +1,10 @@
+-> ab hum react with the help of cdn se bhi toh use kr sakte hai pr asa kyu nahi krte hai ?
+   hum npm se install krte hai react package jisee humme kahi dusre place se fetch nahi krna pada or saath 
+   mein baar baar react 17, 18 version change nahi krne pada, costly hai
+
+-> #VITE
+   - Dev Build bnane ke liye
+   - local server chalane ke liye like localhost:5173
+   - HMR (Hot module replacement) - jaise he kuch change krte hai file mein automatically chrome pr 
+     refresh ho jatta hai
+   - compressing the file during the time when we make the build

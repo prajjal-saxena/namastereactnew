@@ -1,0 +1,28 @@
+{
+  "name": "episode3",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/prajjal-saxena/namastereactnew#readme",
+  "bugs": {
+    "url": "https://github.com/prajjal-saxena/namastereactnew/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prajjal-saxena/namastereactnew.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.1"
+  },
+  "browserslist" : ["last 2 versions"]
+}
