@@ -36,3 +36,10 @@
    title ko yaha likha kissi bhi functional component mein dusre functional component ko call krte hai 
    usa kehte hai.
    Component Composition ka matlab hai ek component ke andar doosre component ko use karke UI banana.
+
+=> PROPS
+   - agar hum data pass karna chate hai components ko dynamically tab hum use krte hai     props.
+   - Props is like just functional argument.
+
+=> What is confliq driven UI?
+   means jaise swiggy, zomato ki UI api hote hai means jaise humme har jagah delhi, bangalore alag alag offer, screen background dikhane hai ya screen tab us hisaab se UI ready hota hai, api ready hota hai usa khate hai
