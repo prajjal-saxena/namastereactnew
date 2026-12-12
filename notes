@@ -8,3 +8,31 @@
    - HMR (Hot module replacement) - jaise he kuch change krte hai file mein automatically chrome pr 
      refresh ho jatta hai
    - compressing the file during the time when we make the build
+
+=> humme code execute krne ke liye baar baar likhna hota hai bada sa npx vite index.html file but hum    package.json mein script likh sakte hai uski help se direct wo likhkr use kr sakte hai. jaise
+   "script" : {
+      "start" : "parcel index.html",
+      "build" : "parcel build index.html",
+      "test" : "jest"
+   }
+
+=> const heading  = React.createElement('h1', {id: "heading"}, "Hello world");
+   const root = ReactDOM.createRoot(document.getElementById('root'));
+   root.render(heading);
+   es tarah se likhne se bachena mein help krta hai JSx 
+   JSX is not html. JSX is like html.
+
+=> BABEL ka kya kaam hota hai
+   - BABEL convert krta hai hamare JSX code ko us code mein jo JS Engine samaj sakke.
+   - jaha vite sab manage kr raha hai sab wahi babel convert krta hai 
+   - hum agar console pr direct likhage jsx like <h1>Hi</h1> showing error toh yahi hota hai yaha code likhte
+     or babel convert krke JS engine ko de deta hai or UI pr show ho jatta hai
+   - or bhi babel ka kaam hota hai jaise ki koi older version ka browser not understand ES6 so yaha pr bhi babel 
+     kaam atta hai wo hamara code ko JS engine ke pass older mein krke bhej deta hai or phir older version pr bhi UI
+     show ho jatta hai
+
+=> COMPONENT COMPOSITION
+   Ab bahut sarre log puchte hai component composition kya hota hai ye hota hai, jaise humne 
+   title ko yaha likha kissi bhi functional component mein dusre functional component ko call krte hai 
+   usa kehte hai.
+   Component Composition ka matlab hai ek component ke andar doosre component ko use karke UI banana.
