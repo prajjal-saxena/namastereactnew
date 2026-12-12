@@ -59,7 +59,7 @@ const resList = [
     data: {
       type: "F",
       id: "74453",
-      name: "Domino's Pizza",
+      name: "Domino's Pizza", 
       uuid: "87727dbd-7f2b-4857-9763-359624165845",
       city: "21",
       area: "Athwa",
