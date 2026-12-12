@@ -1,53 +1,77 @@
 import React from "react";
 import ReactDOM from 'react-dom/client';
 
-// React.createElement = its a Object
-// root.render = jab object se simple html mein convert krta hai render or UI pr show krata hai
-// const heading  = React.createElement('h1', {id: "heading"}, "Hello world");
-// console.log("REACT",heading);
+/**
+ * Header
+ * -logo
+ * -Nav Items
+ * Body
+ * search
+ * RestaurantContainer
+ * -RestaurantCard
+ *   -Img
+ *   -Name of Res, Star Rating, Cuisine, delivery time
+ * Footer
+ * -Copyright
+ * -Links
+ * -Address
+ * -Contact
+ */
+const Header = () => {
+    return (
+        <div className="header">
+            <div className="logo-container">
+                <img src="https://img.magnific.com/premium-vector/logo-steak-restaurant-with-fork-knife_1240970-33805.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
+            </div>
+            <div className="nav-items">
+                <ul>
+                    <li>Home</li>
+                    <li>About us</li>
+                    <li>Contact us</li>
+                    <li>Cart</li>
+                </ul>
+            </div>
+        </div>
+    )
+}
 
-// JSX (transpiled before it reaches the JS) - VITE - Babel
-// JSX => Babel transpiles it to React.createElement => ReactElement-JS Object => HTMLElement(render)
+const RestaurantCard = () => {
+   return (
+     <div className="res-card">
+        <img className="res-logo" alt="res-logo" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/FOOD_CATALOG/IMAGES/CMS/2026/2/21/783dca91-47a2-4bd3-a2ce-ddc33ac3988d_c2caded3-25db-4c2d-befa-b087ffbab4ce.jpg" />
+        <h3>Meghana Foods</h3>
+        <h4>Biryani, North Indian, Asian</h4>
+        <h4>4.4 stars</h4>
+        <h4>38 minutes</h4>
+     </div>
+   )
+}
 
-// Its a react element
-// const jsxheading = <h1 id="heading" className="head">Namaste React using JSX</h1>;
-// ye JSX hai htmlnahi hai jaise HTML mein class likhte hai bss yaha className likhte hai jo ki JS mein likhte hai
-// esliye ye JSX hai HTML nahi
-// console.log("JSX", jsxheading);
+const Body = () => {
+    return (
+        <div className="body">
+            <div className="search">Search</div>
+            <div className="res-container">
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
+               <RestaurantCard />
 
-
-// React Functional Component
- // IF function return a react element its a functional component
- // If function return a piece of JSX its a functional component
-// const headingComponent = () => {
-//     return <h1 className="heading">Namaste React functional Component</h1>;
-// }
-
-// const headingComponent2 = () => <h1 className="heading">Namaste React functional Component</h1>
-
-// const headingComponent3 = () => (
-//     <h1 className="heading">Namaste React</h1>
-// )
-// const root = ReactDOM.createRoot(document.getElementById('root'));
-// root.render(heading)
-
-
-// root.render(heading) : element ko toh hum direct render krlete hai but component ko asa nahi krte
-// root.render(<headingComponent3/>) : asa component ko render krte hai
-
-
-// for example
-const Title =  (<h1 className="head">Namaste React with JSX</h1>)
-// COMPONENT COMPOSITION 
-// Ab bahut sarre log puchte hai component composition kya hota hai ye hota hai, jaise humne 
-// title ko yaha likha kissi bhi functional component mein dusre functional component ko call krte hai 
-// usa kehte hai
-const HeadingComponent = () => (
-    <div id="container">
-       <Title />
-       <h1 className="heading">Namaste React functional Component</h1>
-    </div>
-);
-
+            </div>
+        </div>
+    )
+}
+const AppLayout = () => {
+    return (
+        <div className="app">
+           <Header/>
+           <Body/>
+        </div>
+    )
+}
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<HeadingComponent />);
+root.render(<AppLayout/>);
