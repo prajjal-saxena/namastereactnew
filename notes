@@ -42,4 +42,14 @@
    - Props is like just functional argument.
 
 => What is confliq driven UI?
-   means jaise swiggy, zomato ki UI api hote hai means jaise humme har jagah delhi, bangalore alag alag offer, screen background dikhane hai ya screen tab us hisaab se UI ready hota hai, api ready hota hai usa khate hai
+   means jaise swiggy, zomato ki UI api hote hai means jaise humme har jagah delhi, bangalore alag alag offer, 
+   screen background dikhane hai ya screen tab us hisaab se UI ready hota hai, api ready hota hai usa khate hai
+
+=> Two type of export/import:
+   - Default export/import
+     export default Component;
+     import Component from "path";
+
+   - Named export/ import
+     export const Component;
+     import {Component} from "path";

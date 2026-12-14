@@ -1,0 +1,1 @@
+export const LOGO_URL = "https://img.magnific.com/premium-vector/logo-steak-restaurant-with-fork-knife_1240970-33805.jpg?semt=ais_hybrid&w=740&q=80"

@@ -1,58 +1,3 @@
-import React from "react";
-import ReactDOM from 'react-dom/client';
-
-/**
- * Header
- * -logo
- * -Nav Items
- * Body
- * search
- * RestaurantContainer
- * -RestaurantCard
- *   -Img
- *   -Name of Res, Star Rating, Cuisine, delivery time
- * Footer
- * -Copyright
- * -Links
- * -Address
- * -Contact
- */ 
-const Header = () => {
-    return (
-        <div className="header">
-            <div className="logo-container">
-                <img src="https://img.magnific.com/premium-vector/logo-steak-restaurant-with-fork-knife_1240970-33805.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
-            </div>
-            <div className="nav-items">
-                <ul>
-                    <li>Home</li>
-                    <li>About us</li>
-                    <li>Contact us</li>
-                    <li>Cart</li>
-                </ul>
-            </div>
-        </div>
-    )
-}
-
-// const RestaurantCard = ({resName, cuisins}) => {
-const RestaurantCard = (props) => {
-//    const {resName, cuisins} = props;
-   const {resData} = props;
-   const {name, cuisines, avgRating, costForTwo, deliveryTime} = resData?.data;
-   return (
-     <div className="res-card">
-        <img className="res-logo" alt="res-logo" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_208,h_208,c_fit/FOOD_CATALOG/IMAGES/CMS/2026/2/21/783dca91-47a2-4bd3-a2ce-ddc33ac3988d_c2caded3-25db-4c2d-befa-b087ffbab4ce.jpg" />
-        <h3>{name}</h3>
-        <h4>{cuisines.join(", ")}</h4>
-        <h4>{avgRating} stars</h4>
-        <h4>₹{costForTwo / 100} for two</h4>
-        <h4>{deliveryTime} minutes</h4>
-     </div>
-   )
-}
-
-// Array dummy data
 const resList = [
   {
     type: "restaurant",
@@ -1870,31 +1815,5 @@ const resList = [
     subtype: "basic",
   },
 ];
-const Body = () => {
-    return (
-        <div className="body">
-            <div className="search">Search</div>
-            <div className="res-container">
-               {/* <RestaurantCard resName="Meghana Foods" cuisins="Biryani, North Indian, Asian"/>
-               <RestaurantCard resName="KFC" cuisins= "Burger, Fast Food"/> */}
-               {resList.map((restaurant) => (
-                // ye id eliye deta hai kyoki suppose phale se hamare pass 10 item they but id nahi thi or ab kisine 
-                // new item add kiya toh 11 add kiya toh dubara se re-render honge sarre item but agar humne id de rakhi
-                // hogi 1,2,3.... toh new jo ayega bss wohi render hoga , eliye ye jaroori denna hota hai
-                // bahut log index use krleta hai but react ki officially doc mein bhi esa mna kiya gaya hai
-                  <RestaurantCard key={restaurant.data.id} resData={restaurant} />
-               ))}
-            </div>
-        </div>
-    )
-}
-const AppLayout = () => {
-    return (
-        <div className="app">
-           <Header/>
-           <Body/>
-        </div>
-    )
-}
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<AppLayout/>);
+
+export default resList;
