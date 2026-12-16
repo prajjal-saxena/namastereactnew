@@ -62,7 +62,7 @@
    React esi Virtual DOM ki help se UI mein hone wale badlawo ko samjhta hai or jaroori DOM update krta hai.
    jaise hum koi bhi state ko update krte hai ya props bhejte hai tab yahi hota hai compare the old virtual DOM (14 
    restaurant card ) to new virtual DOM (7 restaurant card filter ) and update the UI.
-
+ 
    Reconciliation kya hota hai jaise humne kuch update kiya like state mein toh react old virtual DOM ko compare
    krta hai new virtual DOM se then pta lgata hai actual DOM mein kya kya update krne ke need hai then poore website
    ki jagah us Virtual DOM ko new mein upadte kr deta hai compare kreke esa diff Algorithm bhi khate hai. that's now
