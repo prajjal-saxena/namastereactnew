@@ -53,3 +53,17 @@
    - Named export/ import
      export const Component;
      import {Component} from "path";
+
+=> useState : whenever a state variable changes react rerender the component.
+=> Reconciliation Algorithm (React Fiber)  (react16 mein aya tha) : 
+   Virtual DOM asli DOM (Document object model) ki 1 halki se javascript representation hote hai.
+   Jab hum react mein koi UI bnate hai, toh react us UI ka ak js object ke roop mein representation tayar krta hai.
+   esi ko Virtual DOM khate hai
+   React esi Virtual DOM ki help se UI mein hone wale badlawo ko samjhta hai or jaroori DOM update krta hai.
+   jaise hum koi bhi state ko update krte hai ya props bhejte hai tab yahi hota hai compare the old virtual DOM (14 
+   restaurant card ) to new virtual DOM (7 restaurant card filter ) and update the UI.
+
+   Reconciliation kya hota hai jaise humne kuch update kiya like state mein toh react old virtual DOM ko compare
+   krta hai new virtual DOM se then pta lgata hai actual DOM mein kya kya update krne ke need hai then poore website
+   ki jagah us Virtual DOM ko new mein upadte kr deta hai compare kreke esa diff Algorithm bhi khate hai. that's now
+   react becomes faster.
