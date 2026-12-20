@@ -58,7 +58,7 @@ const Body = () => {
                     );
                     setListOfRestaurants(filteredList)
                   console.log(listOfRestaurants)
-                }}>Top Rated Restaurants</button>
+                }}>Top Rated Restaurants</button>   
             </div>
             <div className="res-container">
                {filteredRestaurant.map((restaurant) => (
