@@ -67,3 +67,20 @@
    krta hai new virtual DOM se then pta lgata hai actual DOM mein kya kya update krne ke need hai then poore website
    ki jagah us Virtual DOM ko new mein upadte kr deta hai compare kreke esa diff Algorithm bhi khate hai. that's now
    react becomes faster.
+
+=> Microservices
+   Microservices 1 software architecture hai, jisme ak bade application ko chota chota independent service mein divide
+   krdiya jatta hai jaise ex;
+   MONOLITHIC ARCHITECTURE
+   Jaise 1 badda web app hai uska backend , frontend, Auth, DB agar enme koi bhi change hoga toh sabka build bnana 
+   hoga toh hum kya krte hai Microservices ka use krte hai esa domain name same rahata hai but port sabke alag alag
+   ho jatte hai toh agar hume frontend mein change krna hota ahi toh only frontend mein he change hoga eski help se
+   Microservices ki
+
+=> useEffect :
+useeffect always jab component render ho jatta hai tab call hota hai tab work krta hai
+
+=> CORS Policy
+CORS policy kya hota hai, basically ye hota hai ki browser allow nahi krta from one origin to other origin.
+like swiggy API , apne localhost pr chalane ki toh, jaise he origin missmatch hota hai browser api call block krdeta
+hai yahi hota hai cors policy
